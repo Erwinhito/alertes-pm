@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-10T10:45:21.524Z",
+ "updatedAt": "2026-12-11T04:19:34.401Z",
  "jobs": [
+  {
+   "id": "jp-morgan-210815200",
+   "company": "JP Morgan",
+   "category": "Banque",
+   "title": "Payments - Kinexys Liink – Product Manager - Senior Associate - London",
+   "cities": [
+    "Londres"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815200",
+   "postedAt": "2026-12-10T00:00:00.000Z",
+   "salary": null,
+   "experience": null,
+   "description": "Kinexys Liink is looking for a product manager to join our team in London. If you are passionate about shaping the future of payment infrastructure, driving the customer experience with data insights, and making a meaningful impact by delivering high-quality products that resonate with clients, come and join us!\n\nAs a Product Manager Senior Associate within Kinexys Liink team, you'll work directly with clients, manage technical integration with data providers, explore new data opportunities, and engage with our network community. You'll need a strong understanding of the payment industry and its data challenges to encourage user adoption. This role requires versatility and creativity in a fast-paced setting, offering a start-up atmosphere within a leading financial services company.\n\nJob Responsibilities\n\n• Manage technical implementation and overall relationship with data providers, including design scoping, functional testing, tracking of project timelines, and overall performance metrics\n\n• Support commercial discussion and solution designs to drive network adoption\n\n• Own, maintain, and develop a product backlog and prioritize feature enhancements to support new data source expansion or new participant use case\n\n• Collaborate with engineering, design, functional partners to develop product specification and requirements, including control review process to support new product feature roll out\n\n• Manage network communication on key changes and new feature roll outs to external and internal stakeholders\n\n• Manage market research, discovery and analysis to uncover customer solutions and integrate them into the product roadmap\n\nRequired Qualifications, Capabilities and Skills\n\n• Bachelor’s Degree in Finance, Economics, Computer Sciences, Engineering or other related disciplines\n\n• Experiences in a data analysis, products, sales, engineering related role with a general knowledge of API, blockchain, data analytics technologies\n\n• Experience in a client facing and / or technology focused role where business experience and technical acumen was combined\n\n• Demonstrated high performance and experience in product management roles, with prior experience with data or platform products\n\n• Strong communication skills and proven ability to manage stakeholders, timely escalations, project timelines.\n\n• Execution focused, action-oriented and adaptable to meet the evolving needs of a high-growth and fast paced organization\n\n• Excellent team player with an ability to collaborate across functional and business groups\n\nPreferred Qualifications, Capabilities and Skills\n\n• Self-starter; ability to learn and work in a start-up type environment within a large firm\n\n• Experience in leading technical implementation, project management, agile project delivery, and large-scale technical implementation across various internal teams\n\n• Excitement to tackle novel and open-ended problems by leveraging research and scientific approach to solving them\n\n• Able to work under pressure, with competing priorities and deadlines; navigate unexpected roadblocks with ease\n\n• Experience supporting enterprise client onboarding or implementation programs.\n\n• Knowledge of payments, account validation, transaction banking, blockchain networks or financial technology solutions.\n\n• Experience in a highly matrixed organization with multiple stakeholder groups.",
+   "firstSeenAt": "2026-12-11T04:19:34.401Z"
+  },
   {
    "id": "datadog-8437666",
    "company": "Datadog",
