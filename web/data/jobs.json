@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-16T01:32:30.265Z",
+ "updatedAt": "2026-12-16T12:51:27.719Z",
  "jobs": [
+  {
+   "id": "jp-morgan-210812525",
+   "company": "JP Morgan",
+   "category": "Banque",
+   "title": "Information Architecture Product Manager",
+   "cities": [
+    "Londres"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812525",
+   "postedAt": "2026-12-16T00:00:00.000Z",
+   "salary": null,
+   "experience": null,
+   "description": "Help shape the data models that enable post-trade functions across a broad range of products, asset classes, and applications. You’ll work with business and technology teams to support strategic transformation programs and the growing adoption of standardized models. Bring your product management, communication, and collaboration skills to a versatile team working across the firm.\n\nJob Summary:\n\nAs a Product Manager in the Markets and Post Trade Technology Information Architecture team, you will manage the evolution of data models that support post-trade functions. You’ll partner with analysts, information architects, lines of business, and data producer and consumer communities to help deliver strategic business and technology outcomes. You’ll facilitate prioritization, delivery, stakeholder engagement, and adoption of the models across applications.\n\nJob Responsibilities:\n\n• Validate, manage, and prioritize requirements.\n\n• Plan sprints and monitor delivery.\n\n• Manage documentation and quality control.\n\n• Communicate with stakeholders at different levels.\n\n• Chair data modeling discussions.\n\n• Chair Project Working Group and Technical Working Group sessions.\n\n• Onboard new applications to the data models.\n\n• Engage with data strategy product teams.\n\n• Own the value proposition, validation, and adoption of inward investments, including product and process automation using artificial intelligence.\n\n• Manage technical debt.\n\nRequired Qualifications, Capabilities, and Skills:\n\n• Product management experience in a complex, multi-application environment.\n\n• Excellent communication skills.\n\n• A disciplined approach to project management.\n\n• Ability to collaborate effectively as a team member.\n\n• Stakeholder management skills.\n\n• Sprint or Scrum management experience.\n\n• Data- and information-oriented thinking.\n\n• Working knowledge of artificial intelligence tools.\n\n• Data analysis skills.\n\nPreferred Qualifications, Capabilities, and Skills:\n\n• Knowledge of derivatives, securities, fund management, or retail or commercial banking.\n\n• Familiarity with data models and information architecture.\n\n• Familiarity with industry formats such as FpML, FIX, CDM, or SWIFT.\n\nAbout the Team:\n\nThe Markets and Post Trade Technology Information Architecture team owns and manages data models that standardize data representation and interchange across JPMorgan Chase applications supporting Corporate and Investment Bank products and asset classes. The team works across a range of products, functions, and applications. Adoption of these standardized models is foundational to strategic transformation programs across the firm.",
+   "firstSeenAt": "2026-12-16T12:51:27.719Z"
+  },
   {
    "id": "jp-morgan-210816787",
    "company": "JP Morgan",
