@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-15T05:36:41.399Z",
+ "updatedAt": "2026-12-16T01:32:30.265Z",
  "jobs": [
+  {
+   "id": "jp-morgan-210816787",
+   "company": "JP Morgan",
+   "category": "Banque",
+   "title": "Financial Crime Product Manager",
+   "cities": [
+    "Londres"
+   ],
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816787",
+   "postedAt": "2026-12-15T00:00:00.000Z",
+   "salary": null,
+   "experience": null,
+   "description": "J.P. Morgan Personal Investing is building digital investing products for customers across Europe. Our Financial Crime Product team develops capabilities that help protect customers and the firm while supporting a smooth investing experience.\n\nAs a Product Manager, you’ll help improve financial crime capabilities across fraud, AML, KYC/CDD, sanctions screening, transaction monitoring and case management. You’ll work with Product, Engineering, Operations, Compliance and Risk to turn business needs into clear requirements, support delivery and use data to measure results.\n\nWe’re looking for someone with financial crime or fraud experience, strong analytical skills and a practical, collaborative approach. You’ll bring curiosity, take ownership and help teams find smarter ways to work -including through the responsible use of AI and automation.\n\nJob Responsibilities\n\n- Analyse financial crime processes, customer journeys and controls to identify risks, gaps and opportunities to improve.\n\n- Work with stakeholders to understand business needs and translate them into clear product requirements and solutions.\n\n- Use performance data and customer or operational feedback to identify trends, investigate issues and recommend improvements.\n\n- Help define and track success measures, such as fraud losses, alert quality, customer friction, processing times and control effectiveness.\n\n- Support product discovery, backlog prioritisation and delivery planning, including writing user stories and acceptance criteria.\n\n- Coordinate requirements, dependencies, risks and delivery progress across teams.\n\n- Support Agile ceremonies, testing, implementation readiness and post-release reviews.\n\n- Communicate decisions, progress and risks clearly, and follow agreed actions through to completion.\n\n- Identify opportunities to simplify processes and improve product and team effectiveness.\n\n- Explore approved AI and automation tools responsibly, in line with firm requirements for information security and data confidentiality.\n\n- Keep up to date with relevant financial crime trends, typologies and technology.\n\nRequired Qualifications, Capabilities, and Skills\n\n- Experience in financial services, with exposure to fraud, financial crime, financial crime operations or related product capabilities.\n\n- Practical understanding of fraud prevention, detection, monitoring, investigation or controls.\n\n- Experience in a Product Analyst, Business Analyst, Product Management or similar role.\n\n- Strong analytical skills and experience working with data, KPIs, management information or performance reporting.\n\n- Ability to turn analysis into clear findings and practical recommendations.\n\n- Experience gathering requirements, mapping processes, writing user stories and defining acceptance criteria.\n\n- Experience working in an Agile environment and managing priorities, dependencies and delivery activities.\n\n- Clear communication skills and confidence working with technical and non-technical stakeholders.\n\n- A proactive, organised and collaborative approach, with strong attention to detail and a willingness to take ownership.\n\nPreferred Qualifications, Capabilities, and Skills\n\n- Experience in banking, wealth management, brokerage, investment services or digital banking.\n\n- Familiarity with fraud typologies such as account takeover, identity fraud, impersonation, scams or investment-related fraud.\n\n- Exposure to AML, KYC/CDD, sanctions screening, transaction monitoring or case management.\n\n- Experience with fraud detection, alert management or investigator tools.\n\n- Familiarity with UK and European financial crime requirements.\n\n- Exposure to AI/ML, automation or data-driven financial crime solutions.",
+   "firstSeenAt": "2026-12-16T01:32:30.265Z"
+  },
   {
    "id": "barclays-ll-place-digital-product-manager-jr-0000117914-1",
    "company": "Barclays",
