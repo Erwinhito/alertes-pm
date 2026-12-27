@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:50:20.358Z",
+ "updatedAt": "2026-12-27T10:04:31.325Z",
  "sources": [
   {
    "company": "Google",
@@ -8,7 +8,7 @@
    "raw": 11,
    "kept": 1,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Microsoft",
@@ -17,7 +17,7 @@
    "raw": 23,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Amazon",
@@ -26,7 +26,7 @@
    "raw": 40,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Apple",
@@ -35,7 +35,7 @@
    "raw": 130,
    "kept": 1,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Meta",
@@ -53,7 +53,7 @@
    "raw": 5,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "DocuSign",
@@ -71,7 +71,7 @@
    "raw": 0,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Discord",
@@ -80,7 +80,7 @@
    "raw": 27,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Stripe",
@@ -89,7 +89,7 @@
    "raw": 721,
    "kept": 5,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Datadog",
@@ -98,7 +98,7 @@
    "raw": 375,
    "kept": 1,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Airbnb",
@@ -107,7 +107,7 @@
    "raw": 198,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Uber",
@@ -125,25 +125,25 @@
    "raw": 22,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Adobe",
    "category": "Tech",
-   "state": "ok",
-   "raw": 13,
-   "kept": 0,
-   "error": null,
+   "state": "error",
+   "raw": null,
+   "kept": null,
+   "error": "HTTP 429",
    "lastSuccess": "2026-12-27T02:50:20.358Z"
   },
   {
    "company": "Databricks",
    "category": "Tech",
    "state": "ok",
-   "raw": 719,
+   "raw": 717,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "OpenAI",
@@ -152,7 +152,7 @@
    "raw": 878,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Anthropic",
@@ -161,7 +161,7 @@
    "raw": 738,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Revolut",
@@ -179,7 +179,7 @@
    "raw": 152,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Notion",
@@ -188,7 +188,7 @@
    "raw": 174,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Mistral",
@@ -202,11 +202,11 @@
   {
    "company": "JP Morgan",
    "category": "Banque",
-   "state": "error",
-   "raw": null,
-   "kept": null,
-   "error": "HTTP 302",
-   "lastSuccess": "2026-12-24T01:49:25.771Z"
+   "state": "ok",
+   "raw": 295,
+   "kept": 7,
+   "error": null,
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Goldman Sachs",
@@ -215,15 +215,15 @@
    "raw": 22,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "Morgan Stanley",
    "category": "Banque",
-   "state": "ok",
-   "raw": 6,
-   "kept": 0,
-   "error": null,
+   "state": "error",
+   "raw": null,
+   "kept": null,
+   "error": "HTTP 429",
    "lastSuccess": "2026-12-27T02:50:20.358Z"
   },
   {
@@ -269,7 +269,7 @@
    "raw": 75,
    "kept": 2,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "PwC",
@@ -293,10 +293,10 @@
    "company": "BCG",
    "category": "Conseil",
    "state": "ok",
-   "raw": 95,
+   "raw": 93,
    "kept": 0,
    "error": null,
-   "lastSuccess": "2026-12-27T02:50:20.358Z"
+   "lastSuccess": "2026-12-27T10:04:31.325Z"
   },
   {
    "company": "KPMG",
